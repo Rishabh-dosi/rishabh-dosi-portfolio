@@ -305,7 +305,7 @@ export default function Home() {
             />
 
             <textarea
-              rows="5"
+              rows={5}
               placeholder="Tell me about your project"
               className="w-full p-4 rounded-2xl bg-black/40 border border-white/10 outline-none focus:border-cyan-400"
             ></textarea>
